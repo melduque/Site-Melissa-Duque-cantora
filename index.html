@@ -1,15 +1,262 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Melissa Duque | Cantora</title>
-</head>
-<body>
-    <!-- Aviso que o site está em construção -->
-    <h1>Site em Construção</h1>
-    <p>Olá! Este site está atualmente em construção. 
-        Em breve, você poderá encontrar informações sobre a cantora Melissa Duque. 
-        Fique ligado para novidades!</p>    
-</body>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  
+  <body>
+    <div class="site-wrap">
+        <!-- NAVBAR -->
+        <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark sticky-top py-3 navbar-glass position-fixed w-100">
+            <div class="container container-custom">
+                <a class="navbar-brand fw-bold" href="#home">Melissa Duque</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre a artista</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#formatos">Formatos de Show</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <header id="home" class="hero-section d-flex align-items-center">
+            <div class="hero-overlay"></div>
+            <div class="container container-custom">
+                <div class="row align-items-center gy-4 gx-5">
+                    <div class="col-lg-7 text-white" data-aos="fade-up">
+                        <span class="eyebrow">Música pop com sofisticação</span>
+                        <h1 class="display-5 fw-bold mb-3">Melissa Duque</h1>
+                        <p class="lead text-white-50 mb-4">Cantora, compositora e trilha sonora de momentos inesquecíveis. <br>Sua cerimônia ou festa elevada pelas melhores canções.</p>
+                        <div class="typed-wrap mb-4">Eu sou <span id="typed-text" class="text-accent fw-semibold"></span></div>
+                        <a href="https://wa.me/5535992347580?text=Olá%20Melissa,%20gostaria%20de%20um%20orçamento%20para%20meu%20evento." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg shadow btn-cta">Peça seu orçamento</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+        <!-- SOBRE -->
+        <section id="sobre" class="section-padding bg-panel text-white">
+            <div class="container container-custom">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7" data-aos="fade-right">
+                        <span class="eyebrow text-accent">Sobre a Artista</span>
+                        <h2 class="mb-4">A trajetória que conecta emoção e performance</h2>
+                        <p>Melissa Duque é cantora e compositora mineira com presença marcante em Belo Horizonte, reconhecida por apresentações envolventes em feiras e eventos culturais.</p>
+                        <p>Sua história com a música começou cedo: aos 9 anos aprendeu a tocar clarinete e, anos depois, expandiu sua percepção musical através do saxofone e do teclado, apaixonando-se pelo canto assim que solfejou as primeiras melodias.</p>
+                        <div class="row gx-3 gy-3 mt-4">
+                            <!-- Removi o .feature-card de dentro de colunas vazias e usei o grid do bootstrap diretamente -->
+                            <div class="col-12">
+                                <!-- Alterado de feature-card para card-glass para herdar os efeitos visuais desejados -->
+                                <div class="card card-glass p-4 rounded-4 border-0">
+                                    <!-- Adicionado o círculo iluminado para o ícone de guitarra ficar igual aos outros blocos -->
+                                    <div class="icon-circle mb-3"><i class="fas fa-guitar"></i></div>
+                                    
+                                    <h3 class="text-white">Voz & Violão</h3>
+                                    <p class="mb-0 text-light-custom">Seu estilo une uma voz doce com a delicadeza do violão, construindo camadas e texturas que transformam momentos em experiências memoráveis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5" data-aos="fade-left">
+                        <div class="about-image rounded-4 overflow-hidden shadow-lg">
+                            <img src="./images/Melissa Cantora-14.png" alt="Apresentação ao vivo" class="img-fluid" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMATOS DE SHOW -->
+        <section id="formatos" class="section-padding">
+            <div class="container container-custom">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <span class="eyebrow text-accent">Formatos de Show</span>
+                    <h2 class="text-white">Seu evento ou celebração com estilo premium</h2>
+                    <p class="mx-auto text-light-custom mw-650">Cerimônias, recepções e encontros corporativos com repertório personalizado, entregando emoção, sofisticação e presença em cada instante do evento.</p>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card card-glass h-100 rounded-4 border-0">
+                            <div class="card-body p-4">
+                                <div class="icon-circle mb-3"><i class="fas fa-heart"></i></div>
+                                <h3 class="text-white">Formato Base</h3>
+                                <p class="text-light-custom">Voz & violão, ideal para cerimônias intimistas e celebrações elegantes.</p>
+                                <ul class="list-unstyled text-light-custom mb-0 custom-list">
+                                    <li><i class="fas fa-check text-accent me-2"></i>Arranjos ao vivo com textura e emoção</li>
+                                    <li><i class="fas fa-check text-accent me-2"></i>Repertório Pop & Rock refinado</li>
+                                    <li><i class="fas fa-check text-accent me-2"></i>Atmosfera acolhedora e sofisticada</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+                        <div class="card card-glass h-100 rounded-4 border-0">
+                            <div class="card-body p-4">
+                                <div class="icon-circle mb-3"><i class="fas fa-layer-group"></i></div>
+                                <h3 class="text-white">Formato Expansível</h3>
+                                <p class="text-light-custom">Adicione percussão, guitarra ou teclado para recepções com ainda mais energia e presença.</p>
+                                <ul class="list-unstyled text-light-custom mb-0 custom-list">
+                                    <li><i class="fas fa-check text-accent me-2"></i>Opção de duo ou trio</li>
+                                    <li><i class="fas fa-check text-accent me-2"></i>Ambientação musical para entrada, assinatura e festa</li>
+                                    <li><i class="fas fa-check text-accent me-2"></i>Repertório adaptado ao estilo do evento</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card card-glass h-100 rounded-4 border-0">
+                            <div class="card-body p-4">
+                                <div class="row gy-4 align-items-center">
+                                    <div class="col-lg-6">
+                                        <div class="icon-circle mb-3"><i class="fas fa-guitar"></i></div>
+                                        <h3 class="text-white">Canções Customizadas</h3>
+                                        <p class="text-light-custom mb-0">Eternize momentos especiais transformando sua própria história em uma canção única e inesquecível. Desde chás-revelação, pedidos de casamento e homenagens.</p>
+                                    </div>
+                                    <div class="col-lg-6 border-start-lg">
+                                        <ul class="list-unstyled text-light-custom mb-0 custom-list">
+                                            <li class="mb-2"><i class="fas fa-check text-accent me-2"></i><strong>Composição Original:</strong> Melodia inédita criada para o seu momento.</li>
+                                            <li class="mb-2"><i class="fas fa-check text-accent me-2"></i><strong>Letra Personalizada:</strong> Seus detalhes e memórias contados em música.</li>
+                                            <li><i class="fas fa-check text-accent me-2"></i><strong>Apresentação ao Vivo:</strong> A música é executada com exclusividade durante o momento combinado do seu evento.</li>
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <!--
+        <section id="galeria" class="section-padding bg-panel text-white">
+            <div class="container container-custom">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="eyebrow text-accent">Galeria e Clipes</span>
+                <h2>Registros visuais e momentos de palco</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-xl-3" data-aos="zoom-in" data-aos-delay="100">
+                <div class="gallery-card rounded-4 overflow-hidden shadow-sm" data-gallery-index="0" style="cursor: pointer;">
+                    <img src="./images/Melissa Cantora-11.png" alt="Foto artística" />
+                    <div class="gallery-caption"><span>Performances ao vivo</span></div>
+                </div>
+                </div>
+                <div class="col-md-6 col-xl-3" data-aos="zoom-in" data-aos-delay="150">
+                <div class="gallery-card rounded-4 overflow-hidden shadow-sm" data-gallery-index="1" style="cursor: pointer;">
+                    <img src="./images/Melissa Cantora-12.png" alt="Performance" />
+                    <div class="gallery-caption"><span>Casamentos e Eventos</span></div>
+                </div>
+                </div>
+                <div class="col-md-6 col-xl-3" data-aos="zoom-in" data-aos-delay="200">
+                <div class="gallery-card rounded-4 overflow-hidden shadow-sm" data-gallery-index="2" style="cursor: pointer;">
+                    <img src="./images/Melissa Cantora-19.png" alt="Evento" />
+                    <div class="gallery-caption"><span>Bares e Restaurantes</span></div>
+                </div>
+                </div>
+                <div class="col-md-6 col-xl-3" data-aos="zoom-in" data-aos-delay="250">
+                <div class="gallery-card rounded-4 overflow-hidden shadow-sm" data-gallery-index="3" style="cursor: pointer;">
+                    <img src="./images/Melissa Cantora-20.png" alt="Evento" />
+                    <div class="gallery-caption"><span>Material fotográfico</span></div>
+                </div>
+                </div>
+            </div>
+
+            <hr class="my-5"/>
+
+            <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="250">
+                <div class="col-12 col-lg-10 col-xl-8">
+                    <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm">
+                    <iframe src="https://www.youtube.com/embed/avWcgt8CTbE" title="Melissa Duque cantando Level of Concern" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="border-0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        -->
+
+        <!-- MODAL DA GALERIA -->
+        <!--
+        <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content rounded-5 overflow-hidden bg-black border-0">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                <h5 class="modal-title text-white" id="galleryModalLabel">Galeria</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                <div class="row g-0">
+                    <div class="col-lg-8">
+                    <img id="galleryModalImage" src="./images/Melissa Cantora-11.png" alt="Foto da galeria" class="img-fluid w-100" />
+                    </div>
+                    <div class="col-lg-4 p-4">
+                    <h5 id="galleryModalCaption" class="text-white mb-4">Ensaios artísticos</h5>
+                    <div id="galleryModalThumbs" class="row g-3"></div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        -->
+
+
+        <!-- CONTATO -->
+        <section id="contato" class="section-padding">
+            <div class="container container-custom">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7" data-aos="fade-right">
+                    <span class="eyebrow text-accent">Contato</span>
+                    <h2 class="mb-3 text-white">Vamos criar seu momento musical?</h2>
+                    <p class="text-light-custom">Fale sobre sua cerimônia, recepção ou evento social e descubra como a música pode transformar cada instante.</p>
+                    <a href="https://wa.me/5535992347580?text=Olá%20Melissa,%20gostaria%20de%20um%20orçamento%20para%20meu%20evento." target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent btn-lg">Solicitar disponibilidade</a>
+                    </div>
+                    <div class="col-lg-5" data-aos="fade-left">
+                        <div class="contact-card p-4 rounded-4 shadow-lg text-center text-sm-start">
+                            <h5 class="mb-3 text-white fw-bold">Conecte-se:</h5>
+                            <p class="text-light-custom mb-4">Acompanhe meu trabalho nas redes sociais.</p>
+                            <div class="d-flex gap-3 justify-content-center justify-content-sm-start">
+                            <a href="https://www.instagram.com/melissaduquemd" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@melduquem" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://www.youtube.com/@MelissaDuquemd" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer py-4 text-center text-light-custom">
+            <div class="container container-custom">
+                <p class="mb-0"><a href="https://www.melissaduque.com.br" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-light-custom">www.melissaduque.com.br</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts Scripts JS -->
+    <!-- Bootstrap Bundle (Contém os códigos necessários para modais e interações da navbar) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Typed.js: Executa o efeito de digitação mecânica na intro -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <!-- AOS.js: Script de gatilho das animações de rolagem -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Seu arquivo unificado contendo as lógicas customizadas -->
+    <script src="scripts.js"></script>
+  </body>
 </html>
